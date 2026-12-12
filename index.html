@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qui connaît vraiment Sacha ?</title>
+<meta name="claude:search" content="Quiz familial sur mobile pour un premier anniversaire : 18 questions à choix unique, une barre de progression où le portrait du bébé avance, un écran de score avec confettis et un classement en podium. Univers d'aventure de dresseur dans une ambiance douce : blanc cassé, vert sauge et terracotta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--serif:Gelasio,Georgia,"Times New Roman",serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--bg:light-dark(#F6F2EB,#0F1A2E);--card:light-dark(#FFFCF7,#17243C);--surface2:light-dark(#F1EADF,#1E2D49);--ink:light-dark(#3D3832,#E9ECF3);--ink-soft:light-dark(#5E564D,#C4CBDA);--soft:light-dark(#8C8277,#8C98AF);--line:light-dark(#E7DED1,#263654);--sage:light-dark(#8E9B7F,#8FA67E);--sage-dark:light-dark(#687A5A,#B3C7A1);--sage-soft:light-dark(#E6EBDF,#1F3340);--org:#C98568;--red:light-dark(#A9654A,#E6A88A);--terra-soft:light-dark(#F5E4DA,#3A2B31);--danger:light-dark(#B5543F,#E58A74);--ok:light-dark(#687A5A,#8FA67E);--sky:var(--sage-soft);--sun:var(--terra-soft);--taupe:#C9C0B5;--shadow:0 1px 2px rgba(61,56,50,.05),0 6px 20px rgba(61,56,50,.06);--shadow-lg:0 4px 10px rgba(61,56,50,.06),0 18px 40px rgba(61,56,50,.10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.screen{display:none;max-width:560px;margin:0 auto;padding:16px 16px 40px}.screen.on{display:block;animation:in .45s ease both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:10px 20px;border-radius:999px;background:var(--org);color:#fff;font:600 17px var(--sans);box-shadow:0 8px 24px rgba(169,101,74,.28);transition:background .15s,transform .1s}.btn:active{transform:scale(.98)}.btn:hover{background:#A9654A}.btn:disabled{opacity:.5;box-shadow:none}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}.btn.alt:hover{border-color:var(--soft)}
+.photo{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--sage-soft),var(--terra-soft));display:grid;place-items:center}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo .ph{font:500 14px var(--sans);color:var(--ink-soft);opacity:.7;text-align:center;padding:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#draft{background:var(--sky);color:#2f4a2c;font-size:13px;text-align:center;padding:6px 12px;font-weight:600}
+.hero{position:relative;margin:8px 0 0;padding:58px 18px 26px;border-radius:28px;text-align:center;overflow:hidden;background-color:var(--taupe);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='180' viewBox='0 0 260 180'%3E%3Cg fill='%23FFFDF8' fill-opacity='.62'%3E%3Cpath d='M30 46c-7 0-12-5-12-11s5-11 12-11c2-8 9-13 16-13 7 0 13 4 15 10 3-2 6-3 9-3 8 0 14 6 14 14v2c6 1 10 5 10 10z'/%3E%3Cpath d='M160 30c-5 0-9-4-9-8s4-8 9-8c1-6 7-10 12-10 5 0 10 3 11 7 2-1 4-2 7-2 6 0 10 4 10 10v2c4 1 7 4 7 7z'/%3E%3Cpath d='M118 112c-8 0-14-6-14-13s6-13 14-13c2-9 10-15 19-15 8 0 15 4 18 11 3-2 6-3 10-3 9 0 16 7 16 16v3c7 1 12 6 12 12z'/%3E%3Cpath d='M12 150c-5 0-8-3-8-7s3-7 8-7c1-5 6-9 11-9 5 0 9 3 10 6 2-1 4-2 6-2 5 0 9 4 9 9v1c4 1 6 4 6 7z'/%3E%3Cpath d='M214 160c-6 0-10-4-10-9s4-9 10-9c1-6 7-11 13-11 6 0 11 3 13 8 2-1 4-2 7-2 6 0 11 5 11 11v2c5 1 8 4 8 8z'/%3E%3C/g%3E%3C/svg%3E")}
+:root[data-theme=dark] .hero{background-color:#1A2944;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='180' viewBox='0 0 260 180'%3E%3Cg fill='%23FFFDF8' fill-opacity='.12'%3E%3Cpath d='M30 46c-7 0-12-5-12-11s5-11 12-11c2-8 9-13 16-13 7 0 13 4 15 10 3-2 6-3 9-3 8 0 14 6 14 14v2c6 1 10 5 10 10z'/%3E%3Cpath d='M160 30c-5 0-9-4-9-8s4-8 9-8c1-6 7-10 12-10 5 0 10 3 11 7 2-1 4-2 7-2 6 0 10 4 10 10v2c4 1 7 4 7 7z'/%3E%3Cpath d='M118 112c-8 0-14-6-14-13s6-13 14-13c2-9 10-15 19-15 8 0 15 4 18 11 3-2 6-3 10-3 9 0 16 7 16 16v3c7 1 12 6 12 12z'/%3E%3Cpath d='M12 150c-5 0-8-3-8-7s3-7 8-7c1-5 6-9 11-9 5 0 9 3 10 6 2-1 4-2 6-2 5 0 9 4 9 9v1c4 1 6 4 6 7z'/%3E%3Cpath d='M214 160c-6 0-10-4-10-9s4-9 10-9c1-6 7-11 13-11 6 0 11 3 13 8 2-1 4-2 7-2 6 0 11 5 11 11v2c5 1 8 4 8 8z'/%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background-color:#1A2944;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='180' viewBox='0 0 260 180'%3E%3Cg fill='%23FFFDF8' fill-opacity='.12'%3E%3Cpath d='M30 46c-7 0-12-5-12-11s5-11 12-11c2-8 9-13 16-13 7 0 13 4 15 10 3-2 6-3 9-3 8 0 14 6 14 14v2c6 1 10 5 10 10z'/%3E%3Cpath d='M160 30c-5 0-9-4-9-8s4-8 9-8c1-6 7-10 12-10 5 0 10 3 11 7 2-1 4-2 7-2 6 0 10 4 10 10v2c4 1 7 4 7 7z'/%3E%3Cpath d='M118 112c-8 0-14-6-14-13s6-13 14-13c2-9 10-15 19-15 8 0 15 4 18 11 3-2 6-3 10-3 9 0 16 7 16 16v3c7 1 12 6 12 12z'/%3E%3Cpath d='M12 150c-5 0-8-3-8-7s3-7 8-7c1-5 6-9 11-9 5 0 9 3 10 6 2-1 4-2 6-2 5 0 9 4 9 9v1c4 1 6 4 6 7z'/%3E%3Cpath d='M214 160c-6 0-10-4-10-9s4-9 10-9c1-6 7-11 13-11 6 0 11 3 13 8 2-1 4-2 7-2 6 0 11 5 11 11v2c5 1 8 4 8 8z'/%3E%3C/g%3E%3C/svg%3E")}}
+.bunting{position:absolute;left:-2%;right:-2%;top:-4px;height:46px;width:104%}
+.hero .photo{width:min(76vw,300px);aspect-ratio:2/3;margin:22px auto 0;padding:10px;background:#FBF8F2;border:8px solid #7A4E33;border-color:#84573A #6C4429 #5E3B26 #7A4E33;border-radius:3px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 16px 30px rgba(61,46,34,.28)}.hero .photo img{object-fit:contain}
+.hero h1{font-size:clamp(30px,8vw,40px);font-style:italic;color:#3B342D;text-wrap:balance;position:relative}
+:root[data-theme=dark] .hero h1,:root[data-theme=dark] .hero .tag,:root[data-theme=dark] .pets-cap{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1,:root:not([data-theme=light]) .hero .tag,:root:not([data-theme=light]) .pets-cap{color:var(--ink)}}
+.hero .tag{margin:10px auto 0;max-width:32ch;color:#5A5047;font-size:15.5px;position:relative}
+.spark{display:none}
+@keyframes tw{50%{opacity:.25;transform:scale(.7) rotate(20deg)}}
+.pets{display:flex;justify-content:center;align-items:flex-end;gap:clamp(12px,4vw,20px);margin:20px 0 0}
+.pet{margin:0;position:relative}.pet svg{display:block;width:100%;height:auto;overflow:visible}.pet::after{content:"";position:absolute;left:10%;right:10%;bottom:-3px;height:8px;border-radius:50%;background:rgba(61,46,34,.16);z-index:-1}
+.pet.dog{width:clamp(52px,15vw,64px)}.pet.cat{width:clamp(68px,20vw,86px)}.pet.horse{width:clamp(96px,28vw,120px)}
+/* ---------- Animations des personnages (copiées de l'application) ---------- */
+svg [class^="a-"], svg [class*=" a-"] { transform-box: fill-box; }
+/* Clignement des yeux (chat et chien, décalés) */
+.a-blink { transform-origin: center; animation: blink 5.5s infinite; }
+.illu-dog .a-blink { animation-duration: 6.8s; animation-delay: 1.7s; }
+@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95.5% { transform: scaleY(.12); } }
+
+/* Chat : l'oreille frémit, la patte tapote */
+.a-cat-ear { transform-origin: 20% 100%; animation: ear-twitch 7s infinite 2s; }
+@keyframes ear-twitch { 0%, 88%, 100% { transform: rotate(0); } 90% { transform: rotate(-12deg); } 92% { transform: rotate(4deg); } 94% { transform: rotate(-8deg); } 96% { transform: rotate(0); } }
+.a-cat-paw { transform-origin: center bottom; animation: paw-tap 9s infinite 4s; }
+@keyframes paw-tap { 0%, 90%, 100% { transform: translateY(0); } 92% { transform: translateY(-3px); } 94% { transform: translateY(0); } 96% { transform: translateY(-2px); } }
+
+/* Chat endormi : il respire, les « z » s'envolent */
+.a-breathe { transform-origin: center bottom; animation: breathe 3.6s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.012, 1.045); } }
+.a-z { animation: zfloat 3.6s ease-in-out infinite; }
+.a-z2 { animation-delay: 1.2s; }
+@keyframes zfloat { 0% { transform: translate(0, 4px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translate(5px, -8px); opacity: 0; } }
+
+/* Chien : il penche la tête et remue la queue */
+.a-dog-head { transform-origin: 50% 85%; animation: head-tilt 8s ease-in-out infinite 3s; }
+@keyframes head-tilt { 0%, 70%, 100% { transform: rotate(0); } 76%, 88% { transform: rotate(-8deg); } }
+.a-dog-tail { transform-origin: 0% 100%; animation: tail-wag 5s ease-in-out infinite; }
+@keyframes tail-wag { 0%, 60%, 100% { transform: rotate(0); } 64% { transform: rotate(-16deg); } 68% { transform: rotate(10deg); } 72% { transform: rotate(-16deg); } 76% { transform: rotate(10deg); } 80% { transform: rotate(-8deg); } 84% { transform: rotate(0); } }
+
+/* Cheval : la queue balance, la crinière se secoue, l'oreille bouge */
+.a-horse-tail { transform-origin: 10% 5%; animation: tail-swish 6s ease-in-out infinite 1s; }
+@keyframes tail-swish { 0%, 55%, 100% { transform: rotate(0); } 63% { transform: rotate(9deg); } 71% { transform: rotate(-5deg); } 79% { transform: rotate(6deg); } 87% { transform: rotate(0); } }
+.a-horse-mane { transform-origin: 20% 10%; animation: mane-shake 9s ease-in-out infinite 5s; }
+@keyframes mane-shake { 0%, 85%, 100% { transform: rotate(0); } 88% { transform: rotate(-5deg); } 91% { transform: rotate(4deg); } 94% { transform: rotate(-2deg); } 97% { transform: rotate(0); } }
+.a-horse-ear { transform-origin: 30% 100%; animation: ear-twitch 7.5s infinite 3.5s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .a-blink, .a-cat-ear, .a-cat-paw, .a-breathe, .a-z, .a-dog-head, .a-dog-tail, .a-horse-tail, .a-horse-mane, .a-horse-ear { animation: none !important; }
+}
+
+.pet.dog svg{filter:none}:root[data-theme=dark] .pet.dog svg{filter:drop-shadow(0 0 1.2px rgba(220,230,255,.55))}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pet.dog svg{filter:drop-shadow(0 0 1.2px rgba(220,230,255,.55))}}
+.pets-cap{margin:8px 0 0;font:italic 400 15px var(--serif);color:#5A5047}
+.intro{margin:22px 0 18px;color:var(--ink-soft);text-align:center}
+.field label{display:block;font:600 15px var(--sans);color:var(--ink-soft);margin-bottom:7px}
+.field input{width:100%;font-size:17px;padding:13px 15px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:16px;-webkit-appearance:none}.field input:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 4px var(--sage-soft)}
+.see{display:block;margin:14px auto 0;font-weight:600;color:var(--sage-dark);min-height:44px}
+</style>
+<div id="draft" hidden>Mode brouillon : photos et bonnes réponses des questions 1 à 13 à compléter</div>
+
+<section class="screen on" id="s-home">
+  <div class="hero">
+    <svg class="bunting" viewBox="0 0 360 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6Q180 26 360 6" fill="none" stroke="#8C8277" stroke-width="1.2"/><path d="M12 7.3L38 9.8L25.0 32.6Z" fill="#C98568"/><path d="M49 10.7L75 12.6L62.0 35.7Z" fill="#8E9B7F"/><path d="M86 13.3L112 14.6L99.0 38.0Z" fill="#C4A15A"/><path d="M123 15.0L149 15.7L136.0 39.4Z" fill="#E6EBDF"/><path d="M160 15.9L186 16.0L173.0 40.0Z" fill="#B48A9B"/><path d="M197 15.9L223 15.4L210.0 39.7Z" fill="#7E9FA2"/><path d="M234 15.1L260 14.0L247.0 38.6Z" fill="#C98568"/><path d="M271 13.4L297 11.8L284.0 36.7Z" fill="#8E9B7F"/><path d="M308 10.9L334 8.7L321.0 33.9Z" fill="#C4A15A"/></svg>
+    <h1>Qui connaît vraiment Sacha ?</h1>
+    <div class="photo" data-photo="accueil"></div>
+    <p class="tag" style="margin-top:22px">« 1 an avec cet apprenti chasseur Pokémon… Voyons qui a vraiment suivi cette première année ! »</p>
+    <div class="pets" aria-label="Le chien, le chat et le cheval de la maison">
+      <figure class="pet dog"><svg viewBox="0 0 100 110" aria-hidden="true" class="illu-dog">
+        <path class="a-dog-tail" d="M72 96 C86 98 92 86 88 74 C86 68 80 68 81 74 C83 82 80 88 70 88 Z" fill="#2B221E" stroke="#2B221E" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M80.0 80.0 L82.3 84.1 L78.5 87.4 L79.1 91.9 L74.3 94.1 L73.1 98.5 L67.6 99.4 L64.8 103.3 L59.3 102.8 L55.1 105.8 L50.0 104.0 L44.9 105.8 L40.7 102.8 L35.2 103.3 L32.4 99.4 L26.9 98.5 L25.7 94.1 L20.9 91.9 L21.5 87.4 L17.7 84.1 L20.0 80.0 L17.7 75.9 L21.5 72.6 L20.9 68.1 L25.7 65.9 L26.9 61.5 L32.4 60.6 L35.2 56.7 L40.7 57.2 L44.9 54.2 L50.0 56.0 L55.1 54.2 L59.3 57.2 L64.8 56.7 L67.6 60.6 L73.1 61.5 L74.3 65.9 L79.1 68.1 L78.5 72.6 L82.3 75.9 L80.0 80.0 Z" fill="#2B221E" stroke="#2B221E" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M40 98 q0 -9 7 -9 q6 0 6 9z M53 98 q0 -9 6 -9 q7 0 7 9z" fill="#3A2D27" stroke="#4E3D34" stroke-width="1"/>
+        <g fill="none" stroke="#4A3A31" stroke-width="1.1" stroke-linecap="round" opacity=".9">
+          <path d="M30 60 q-4 6 -2 12"/><path d="M70 60 q4 6 2 12"/><path d="M36 74 q-2 6 0 12"/><path d="M64 74 q2 6 0 12"/><path d="M50 72 v10"/>
+        </g>
+        <g class="a-dog-head">
+          <path d="M27 34 L24 6 L44 26 Z" fill="#2B221E" stroke="#2B221E" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M73 34 L76 6 L56 26 Z" fill="#2B221E" stroke="#2B221E" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M29 28 L27 13 L37 24 Z" fill="#5B4136"/><path d="M71 28 L73 13 L63 24 Z" fill="#5B4136"/>
+          <path d="M77.0 46.0 L79.9 49.7 L75.9 52.5 L77.5 56.7 L72.7 58.4 L72.9 62.9 L67.7 63.4 L66.3 67.7 L61.2 66.9 L58.5 70.7 L53.8 68.8 L50.0 71.8 L46.2 68.8 L41.5 70.7 L38.8 66.9 L33.7 67.7 L32.3 63.4 L27.1 62.9 L27.3 58.4 L22.5 56.7 L24.1 52.5 L20.1 49.7 L23.0 46.0 L20.1 42.3 L24.1 39.5 L22.5 35.3 L27.3 33.6 L27.1 29.1 L32.3 28.6 L33.7 24.3 L38.8 25.1 L41.5 21.3 L46.2 23.2 L50.0 20.2 L53.8 23.2 L58.5 21.3 L61.2 25.1 L66.3 24.3 L67.7 28.6 L72.9 29.1 L72.7 33.6 L77.5 35.3 L75.9 39.5 L79.9 42.3 L77.0 46.0 Z" fill="#2B221E" stroke="#2B221E" stroke-width="2.5" stroke-linejoin="round"/>
+          <ellipse cx="50" cy="56" rx="10" ry="7.5" fill="#6A4A3A"/>
+        <g class="a-blink"><circle cx="39" cy="45" r="5" fill="#6B4A36"/><circle cx="39" cy="45" r="3" fill="#15100E"/><circle cx="40.4" cy="43.6" r="1.3" fill="#fff"/>
+        <circle cx="61" cy="45" r="5" fill="#6B4A36"/><circle cx="61" cy="45" r="3" fill="#15100E"/><circle cx="62.4" cy="43.6" r="1.3" fill="#fff"/></g>
+        <ellipse cx="50" cy="53.5" rx="3.6" ry="2.6" fill="#0F0B0A"/>
+        <path d="M46.5 59 q3.5 8 7 0z" fill="#E59B8E"/>
+        <path d="M44.5 58 q5.5 3 11 0" fill="none" stroke="#0F0B0A" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+      </svg></figure>
+      <figure class="pet cat"><svg viewBox="0 0 100 70" aria-hidden="true" class="illu-cat">
+        <path d="M22 34 L18 6 L42 22 Z" fill="#FFFCF7" stroke="#6B4A36" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="M24 28 L22 12 L36 22 Z" fill="#F2C7B8"/>
+        <g class="a-cat-ear">
+          <path d="M78 34 L82 6 L58 22 Z" fill="#FFFCF7" stroke="#6B4A36" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M76 28 L78 12 L64 22 Z" fill="#F2C7B8"/>
+        </g>
+        <path d="M14 62 C12 38 28 20 50 20 C72 20 88 38 86 62 Z" fill="#FFFCF7" stroke="#6B4A36" stroke-width="1.3"/>
+        <g class="a-blink">
+          <path d="M34 42 q5 -5 10 0 q-5 4 -10 0z" fill="#7E93A3"/><circle cx="39" cy="42" r="1.6" fill="#2E2A26"/>
+          <path d="M56 42 q5 -5 10 0 q-5 4 -10 0z" fill="#7E93A3"/><circle cx="61" cy="42" r="1.6" fill="#2E2A26"/>
+        </g>
+        <path d="M47 50 h6 l-3 3z" fill="#E59B8E"/>
+        <path d="M50 53 q-3 4 -6 2 M50 53 q3 4 6 2" fill="none" stroke="#6B4A36" stroke-width="1" stroke-linecap="round"/>
+        <g stroke="#6B4A36" stroke-width=".7" opacity=".55" stroke-linecap="round"><path d="M30 52 L14 50"/><path d="M30 55 L15 57"/><path d="M70 52 L86 50"/><path d="M70 55 L85 57"/></g>
+        <path d="M20 62 q0 -9 10 -9 q10 0 10 9z" fill="#FFFCF7" stroke="#6B4A36" stroke-width="1.3"/>
+        <path class="a-cat-paw" d="M60 62 q0 -9 10 -9 q10 0 10 9z" fill="#FFFCF7" stroke="#6B4A36" stroke-width="1.3"/>
+        <g stroke="#6B4A36" stroke-width=".9" stroke-linecap="round"><path d="M27 62 v-3"/><path d="M33 62 v-3"/><path d="M67 62 v-3"/><path d="M73 62 v-3"/></g>
+      </svg></figure>
+      <figure class="pet horse"><svg viewBox="0 0 150 116" aria-hidden="true" class="illu-horse">
+        <defs><clipPath id="horse-body"><path d="M16 50 C20 54 28 52 32 46 C38 54 44 60 48 72 C52 84 62 86 74 85 L104 85 C118 85 128 80 132 66 C136 52 130 40 118 39 C100 38 80 42 62 38 C52 34 44 24 38 16 C36 12 32 10 28 12 C24 14 20 20 16 30 C12 38 12 46 16 50 Z"/></clipPath></defs>
+        <path class="a-horse-tail" d="M128 46 C140 54 144 74 140 98 C136 102 130 100 130 92 C132 78 128 64 122 56 Z" fill="#4A372D" stroke="#6B4A36" stroke-width="1"/>
+        <g stroke="#6B4A36" stroke-width="1.2" stroke-linejoin="round">
+          <path d="M52 78 L50 102 L60 102 L62 80 Z" fill="#FBF7F0"/>
+          <path d="M108 78 C110 88 106 92 106 102 L116 102 C116 92 120 88 118 78 Z" fill="#3A2C25"/>
+        </g>
+        <path d="M16 50 C20 54 28 52 32 46 C38 54 44 60 48 72 C52 84 62 86 74 85 L104 85 C118 85 128 80 132 66 C136 52 130 40 118 39 C100 38 80 42 62 38 C52 34 44 24 38 16 C36 12 32 10 28 12 C24 14 20 20 16 30 C12 38 12 46 16 50 Z" fill="#FBF7F0"/>
+        <g clip-path="url(#horse-body)" fill="#3A2C25">
+          <path d="M10 10 L40 10 C44 26 48 40 46 52 C40 56 34 50 30 44 C26 40 18 40 10 40 Z"/>
+          <path d="M70 36 C82 46 98 46 108 38 L112 58 C102 70 84 72 74 62 C68 54 66 44 70 36 Z"/>
+          <path d="M120 36 L140 36 L140 90 L118 90 C112 80 112 66 118 58 C124 52 120 44 120 36 Z"/>
+        </g>
+        <path d="M22 22 C20 30 17 38 16 46 L20 48 C21 40 23 32 26 24 Z" fill="#FBF7F0"/>
+        <path d="M16 50 C20 54 28 52 32 46 C38 54 44 60 48 72 C52 84 62 86 74 85 L104 85 C118 85 128 80 132 66 C136 52 130 40 118 39 C100 38 80 42 62 38 C52 34 44 24 38 16 C36 12 32 10 28 12 C24 14 20 20 16 30 C12 38 12 46 16 50 Z" fill="none" stroke="#6B4A36" stroke-width="1.3"/>
+        <path class="a-horse-mane" d="M36 10 C44 16 52 26 60 34 C62 40 56 44 54 40 C50 34 46 30 42 26 C46 34 48 40 46 46 C40 36 34 26 30 16 Z" fill="#4A372D" stroke="#6B4A36" stroke-width="1"/>
+        <path class="a-horse-ear" d="M30 13 L31 4 L36 12 Z" fill="#3A2C25" stroke="#6B4A36" stroke-width="1" stroke-linejoin="round"/>
+        <circle cx="26" cy="24" r="1.7" fill="#120E0C"/>
+        <path d="M16 46 q2 1 3 -1" fill="none" stroke="#120E0C" stroke-width=".9" stroke-linecap="round"/>
+        <g stroke="#6B4A36" stroke-width="1.2" stroke-linejoin="round">
+          <path d="M64 80 L64 104 L74 104 L76 82 Z" fill="#FBF7F0"/>
+          <path d="M118 74 C122 86 118 92 120 104 L130 104 C128 92 132 84 128 72 Z" fill="#FBF7F0"/>
+        </g>
+        <g fill="#F1E9DC" stroke="#6B4A36" stroke-width="1" stroke-linejoin="round">
+          <path d="M48 96 q7 -5 14 0 l2 9 q-9 3 -18 0z"/><path d="M62 98 q7 -5 14 0 l2 9 q-9 3 -18 0z"/>
+          <path d="M104 96 q7 -5 14 0 l2 9 q-9 3 -18 0z"/><path d="M118 98 q7 -5 14 0 l2 9 q-9 3 -18 0z"/>
+        </g>
+      </svg></figure>
+    </div>
+    <p class="pets-cap">et ses trois fidèles compagnons d'aventure</p>
+  </div>
+  <p class="intro">Sacha a grandi, découvert le monde, fait quelques bêtises et conquis toute sa famille. Mais qui connaît vraiment tous ses secrets ? C'est le moment de le découvrir !</p>
+  <form class="field" id="f-name">
+    <label for="prenom">Ton prénom de dresseur</label>
+    <input id="prenom" maxlength="30" autocomplete="given-name" placeholder="Ex. Tata Julie">
+    <button class="btn" id="go" disabled>Commencer l'aventure</button>
+  </form>
+  <button class="see" data-go="board">Voir le classement</button>
+</section>
+
+<style>
+.track-wrap{position:sticky;top:0;z-index:5;margin:0 -16px;padding:12px 20px 8px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.track-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 16px var(--serif);margin-bottom:6px}
+.badges{display:flex;gap:6px}.badge{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;background:var(--line);color:var(--soft);transition:.4s}.badge.got{background:var(--sage-dark);color:var(--card);box-shadow:0 0 0 3px var(--sage-soft);transform:scale(1.08)}
+.track{position:relative;height:56px;margin:0 22px}
+.rail{position:absolute;left:0;right:0;top:25px;height:8px;border-radius:999px;background:var(--line)}
+.fill{position:absolute;left:0;top:25px;height:8px;border-radius:999px;background:linear-gradient(90deg,var(--sage),var(--org));transition:width .7s cubic-bezier(.5,1.6,.4,1)}
+.dots{position:absolute;left:0;right:0;top:26px;display:flex;justify-content:space-between}.dots i{width:4px;height:4px;border-radius:50%;background:var(--card);opacity:.8}
+.finish{position:absolute;right:-22px;top:12px;font-size:26px}
+.head{position:absolute;top:-8px;width:50px;height:60px;margin-left:-25px;transition:left .7s cubic-bezier(.5,1.6,.4,1);z-index:2;filter:drop-shadow(0 0 0 #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 4px 6px #0005)}
+.head.hop{animation:hop .7s ease}
+@keyframes hop{30%{transform:translateY(-12px) rotate(-8deg)}60%{transform:translateY(0) rotate(4deg)}}
+.head .photo{width:100%;height:100%;background:none}.head .photo img{object-fit:contain}.head .ph{font-size:9px;padding:2px}
+.qcard{margin-top:18px;background:var(--card);border-radius:20px;padding:20px 18px;box-shadow:var(--shadow)}
+.qnum{display:inline-block;background:var(--sage-soft);color:var(--sage-dark);font:600 13px var(--sans);padding:4px 12px;border-radius:999px}
+.qtext{font-size:clamp(22px,5.8vw,27px);margin:12px 0 18px}
+.qcard .photo{border-radius:12px;aspect-ratio:4/3;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:56px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-weight:500;font-size:16.5px;transition:border-color .15s,background .15s}
+.opt b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1.5px solid var(--line);font:500 15px var(--serif)}
+.opt.sel{border-color:var(--org);background:color-mix(in srgb,var(--sun) 35%,var(--bg));animation:pick .35s ease}.opt.sel b{background:var(--org);border-color:var(--org);color:#fff}
+@keyframes pick{40%{transform:scale(1.03)}}
+.opt:disabled{cursor:default}.opt.dim{opacity:.5}
+.opt.good{border-color:var(--sage-dark);background:var(--sage-soft)}.opt.good b{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.opt.bad{border-color:var(--danger);background:var(--terra-soft)}.opt.bad b{background:var(--danger);border-color:var(--danger);color:var(--card)}
+.opt.good.now{animation:pick .4s ease}.opt.bad.now{animation:shake .4s ease}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fb{margin-top:14px;padding:12px 16px;border-radius:12px;font:500 18px/1.3 var(--serif);animation:in .35s ease both}.fb small{display:block;font:500 14px var(--sans);color:var(--ink-soft);margin-top:3px}
+.fb.ok{background:var(--sage-soft);color:var(--ink)}.fb.ko{background:var(--terra-soft);color:var(--ink)}
+.pts{font:600 14px var(--sans);color:var(--red)}
+.nav{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin-top:20px}.nav .btn{white-space:nowrap;padding:10px 14px}
+.toast{position:fixed;left:50%;top:118px;transform:translate(-50%,-20px);opacity:0;z-index:20;background:var(--ink);color:var(--card);font:500 15px var(--sans);padding:12px 20px;border-radius:999px;box-shadow:var(--shadow-lg);pointer-events:none;transition:.3s;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}
+.qanim{animation:qin .4s ease both}@keyframes qin{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.qanim.back{animation-name:qback}@keyframes qback{from{opacity:0;transform:translateX(-30px)}}
+</style>
+<section class="screen" id="s-quiz">
+  <div class="track-wrap">
+    <div class="track-top"><span id="qcount">Question 1 / 18</span><span class="pts" id="live">★ 0 pt</span><span class="badges" id="badges"></span></div>
+    <div class="track"><div class="rail"></div><div class="fill" id="fill"></div><div class="dots" id="dots"></div><span class="finish">🏁</span>
+      <div class="head" id="head"><div class="photo"></div></div></div>
+  </div>
+  <div id="qbox"></div>
+  <div class="nav"><button class="btn alt" id="prev">← Retour</button><button class="btn" id="next">Question suivante</button></div>
+</section>
+<div class="toast" id="toast"></div>
+
+<style>
+.memo{text-align:center;padding-top:20px}
+.polaroid{background:#fff;padding:9px 9px 44px;border-radius:2px;box-shadow:0 1px 2px rgba(60,45,30,.2),0 10px 22px rgba(60,45,30,.22);transform:rotate(-2.5deg);margin:24px auto;width:min(80vw,330px);position:relative}
+.polaroid .photo{aspect-ratio:1;border-radius:3px}
+.polaroid span{position:absolute;bottom:12px;left:0;right:0;font:italic 400 17px var(--serif);color:#3D3832}
+.memo h2{font-size:clamp(28px,7.5vw,36px);font-style:italic}.memo p{color:var(--ink-soft);max-width:32ch;margin:10px auto 22px}
+</style>
+<section class="screen memo" id="s-memo">
+  <span class="qnum">Pause souvenir</span>
+  <div class="polaroid"><div class="photo" data-photo="souvenir"></div><span>Un petit souvenir de dresseur</span></div>
+  <h2>Nouvelle étape débloquée !</h2>
+  <p>Déjà 10 questions ! Petite pause pour admirer notre héros… Encore 8 épreuves avant le podium.</p>
+  <button class="btn" id="memo-go">Reprendre l'aventure</button>
+</section>
+
+<style>
+.recap h2{font-size:clamp(30px,8vw,40px);margin:12px 0 6px}.recap>p{color:var(--soft);margin:0 0 16px}
+.rows{display:grid;gap:8px;margin-bottom:20px}
+.row{display:flex;gap:12px;align-items:center;text-align:left;background:var(--card);border-radius:12px;padding:10px 14px;min-height:52px;box-shadow:var(--shadow);border-left:4px solid var(--line)}
+.row .n{flex:none;font:500 15px var(--serif);color:var(--soft);width:30px}.row .a{flex:1}.row .q{font-size:13px;color:var(--soft);display:block}
+.row.miss{border-left-color:var(--danger)}
+</style>
+
+<style>
+.res{text-align:center}
+.res .photo{width:min(58vw,230px);aspect-ratio:1;border-radius:50%;margin:10px auto 0;border:6px solid var(--card);box-shadow:0 0 0 2px var(--sage),var(--shadow-lg)}
+.score{font:500 clamp(64px,20vw,92px)/1 var(--serif);color:var(--red);margin:16px 0 0}.score small{font-size:.38em;color:var(--soft)}
+.res h2{font-size:clamp(26px,7vw,34px);font-style:italic;margin-top:14px}.msg{font-size:17px;font-weight:500;color:var(--ink-soft);max-width:32ch;margin:12px auto 6px}.sub{color:var(--soft);margin:0 0 20px}
+.res .btn{margin-top:10px}
+.answers{text-align:left;margin-top:30px}.answers h3{font-size:22px;margin-bottom:12px}
+.row.good{border-left-color:var(--sage)}.mark{flex:none;font-size:18px}.right{display:block;font-size:14px;color:var(--sage-dark);font-weight:600}
+canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:30}
+</style>
+<section class="screen res" id="s-result">
+  <div class="photo" id="r-photo" data-photo="res3"></div>
+  <h2 id="r-name"></h2>
+  <p class="score" id="r-score"></p>
+  <p class="msg" id="r-msg"></p>
+  <p class="sub" id="r-sub"></p>
+  <button class="btn" data-go="board">Voir le classement</button>
+  <button class="btn alt" id="share">Copier mon score pour la famille</button>
+  <div class="answers"><h3>Tes réponses</h3><div class="rows" id="ansrows"></div></div>
+</section>
+<canvas id="confetti"></canvas>
+
+<style>
+.board{text-align:center}
+.board h2{font-size:clamp(26px,7vw,36px);font-style:italic;margin:14px 0 8px;text-wrap:balance}.board>p{color:var(--ink-soft);margin:0 0 20px}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:8px;margin:20px 0 22px}
+.step{display:flex;flex-direction:column;align-items:center;gap:6px}
+.step .who{font:500 16px var(--serif);overflow-wrap:anywhere}.step .pts{font-size:14px;color:var(--soft);font-weight:600}
+.block{width:100%;border-radius:16px 16px 6px 6px;display:grid;place-items:center;font-size:32px;color:#fff;box-shadow:var(--shadow)}
+.p1 .block{height:130px;background:var(--org)}.p2 .block{height:96px;background:var(--sage)}.p3 .block{height:72px;background:var(--taupe)}
+.p1{order:2}.p2{order:1}.p3{order:3}
+.p1 .who{font-size:19px}
+.list{display:grid;gap:8px;text-align:left}
+.list .row .n{width:40px;font-size:17px;color:var(--ink)}.list .s{font:600 17px var(--serif);color:var(--org)}
+.empty{color:var(--soft);padding:30px 10px}
+.board .btn{margin-top:22px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+</style>
+<section class="screen board" id="s-board">
+  <div class="photo" data-photo="podium" style="width:96px;aspect-ratio:1;border-radius:50%;margin:8px auto 0;border:4px solid var(--sun)"></div>
+  <h2>Le classement des dresseurs de Sacha</h2>
+  <p>Qui sera le véritable champion de la famille ?</p>
+  <div class="podium" id="podium"></div>
+  <div class="list" id="list"></div>
+  <p class="note" id="b-note"></p>
+  <button class="btn alt" data-go="home">Retour à l'accueil</button>
+</section>
+
+<script>
+{
+/* ================== À COMPLÉTER ==================
+   PHOTOS : coller ici l'image (data:image/jpeg;base64,...) ou le nom du fichier (ex. "accueil.jpg")
+   pos : cadrage du visage, ex. "50% 30%" (horizontal vertical) */
+const PHOTOS={
+  accueil:{src:"accueil.jpg",pos:"50% 30%"},
+  souvenir:{src:"souvenir.jpg",pos:"50% 22%"},   // sert aussi pour la question 11
+  podium:{src:"podium.jpg",pos:"55% 40%"},
+  tete:{src:"tete-ok.png",pos:"50% 50%"},        // tête détourée : dernière réponse juste (et au départ)
+  teteKo:{src:"tete.png",pos:"50% 50%"},         // tête détourée : dernière réponse fausse
+  res1:{src:"res-1.jpg",pos:"50% 50%"},          // résultat 0 à 7 points
+  res2:{src:"res-2.jpg",pos:"50% 50%"},          // résultat 8 à 14 points
+  res3:{src:"res-3.jpg",pos:"50% 50%"}           // résultat 15 à 18 points
+};
+/* ================== SUPABASE ==================
+   Colle entre les guillemets l'URL du projet et la clé publique (anon ou publishable).
+   Laisser vide = mode démo (scores gardés sur cet appareil uniquement). */
+const SUPABASE_URL = "https://zboxqfajlyqvxozrayab.supabase.co";
+const SUPABASE_KEY = "sb_publishable_cYrAhFjwXJhPk1Zfn7sYmQ_UXHchKyT";
+
+/* bonne : index de la bonne réponse (0 = A, 1 = B, 2 = C, 3 = D). null = à compléter */
+const Q=[
+ {t:"Sacha est-il un « bébé Marrakech » ?",o:["Oui, bien sûr !","C'est un secret !","Non, malgré la légende.","Aucune idée."],bonne:2},
+ {t:"Quel prénom son père rêvait-il de lui donner ?",o:["Jean Claude","Achraf - Désiré","Killian","Sofiane"],bonne:1},
+ {t:"Quel est le deuxième prénom de Sacha ?",o:["Eliott","Jean","Junior","Christophe"],bonne:3},
+ {t:"Combien pesait Sacha à la naissance ?",o:["3,2 kg","2,5 kg","2,9 kg","3,5 kg"],bonne:2},
+ {t:"Combien mesurait Sacha à la naissance ?",o:["48 cm","50 cm","46 cm","52 cm"],bonne:0},
+ {t:"Comment s'appelait l'infirmière qui s'est occupée de nous à la maternité ?",o:["Sophie","Isabelle","Valérie","Christine"],bonne:3},
+ {t:"Quel est l'un des surnoms de Sacha ?",o:["Chouchou","Petit Koala","Monsieur Quiproquo","Bébé Voyageur"],bonne:2},
+ {t:"Quel est son « jouet » préféré ?",o:["Le doudou","Les roues","Le ballon","Les cubes"],bonne:1},
+ {t:"Quelle est la chanson préférée de Sacha ?",o:["Frère Jacques","Une souris verte","Ah vous dirai-je maman","Tourne petit moulin"],bonne:3},
+ {t:"Vrai ou faux : Sacha a déjà fait une nuit complète.",o:["Vrai","Faux"],bonne:0},
+ {t:"À quel âge avait Sacha sur cette photo ?",o:["3 mois","6 mois","9 mois","1 an"],bonne:1,photo:"souvenir"},
+ {t:"Combien de dents Sacha a-t-il pour son premier anniversaire ?",o:["2","4","6","8"],bonne:2},
+ {t:"Quelle étape est arrivée en premier ?",o:["Première dent","Il tient assis","Quatre pattes","Première fois aux urgences"],bonne:1},
+ {t:"Qu'est-ce qui fait rire Sacha à tous les coups ?",o:["Les grimaces","Les chatouilles aux pieds","Les prouts sur le ventre","Les chansons"],bonne:2},
+ {t:"Quelle est sa plus grosse petite bêtise ?",o:["Renverser son biberon","Caca dans son pyjama","Manger ses chaussettes","Jeter ses jouets par terre"],bonne:1},
+ {t:"Comment calmer Sacha ?",o:["Une promenade","Un biberon","Une chanson","Dolodent"],bonne:3},
+ {t:"Quel est l'endroit préféré de Sacha ?",o:["La douche","Son lit","La voiture","Le salon"],bonne:0},
+ {t:"Quel est le pire moment de la journée pour Sacha ?",o:["Le repas","Le bain","Le change","Le coucher"],bonne:2}
+];
+const MSG=[[3,"Ouh là… Tu as rencontré Sacha quelques fois, mais tu n'as pas encore débloqué tous ses secrets !"],[7,"Il va falloir passer un peu plus de temps avec notre petit dresseur !"],[11,"Pas mal ! Tu as suivi quelques épisodes de l'aventure Sacha !"],[14,"Tu es un vrai membre de l'équipe Sacha !"],[17,"Impressionnant ! Tu connais presque tous ses secrets !"],[18,"PARFAIT ! Tu es officiellement le meilleur connaisseur de Sacha. Même le Professeur Chen est impressionné !"]];
+const L="ABCD", N=Q.length, PAUSE_AFTER=10, MILESTONES=[6,12,18];
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+let name="", ans=Array(N).fill(null), cur=0, memoSeen=false;
+
+const draft=Object.values(PHOTOS).some(p=>!p.src)||Q.some(q=>q.bonne===null);
+$("#draft").hidden=!draft;
+
+function paintPhotos(){
+  const labels={accueil:"Photo d'accueil",souvenir:"Photo souvenir",podium:"Photo du podium",tete:"Sacha"};
+  document.querySelectorAll("[data-photo]").forEach(el=>{
+    const p=PHOTOS[el.dataset.photo];
+    if(p&&p.src){el.innerHTML="";const i=new Image();i.src=p.src;i.alt="Sacha";i.style.objectPosition=p.pos;el.append(i)}
+    else el.innerHTML='<span class="ph">'+labels[el.dataset.photo]+'<br>à venir</span>';
+  });
+}
+paintPhotos();
+[PHOTOS.tete.src,PHOTOS.teteKo.src].forEach(u=>{new Image().src=u});
+
+function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id==="s-"+id));scrollTo(0,0);if(id==="board")loadBoard()}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)show(g.dataset.go)});
+
+/* Accueil */
+$("#prenom").addEventListener("input",e=>{$("#go").disabled=!e.target.value.trim()});
+$("#f-name").addEventListener("submit",e=>{e.preventDefault();name=$("#prenom").value.trim();if(!name)return;ans=Array(N).fill(null);cur=0;memoSeen=false;buildTrack();show("quiz");renderQ(0)});
+
+/* Barre de progression */
+function buildTrack(){
+  $("#dots").innerHTML=Q.map(()=>"<i></i>").join("");
+  $("#badges").innerHTML=MILESTONES.map((m,i)=>'<span class="badge" title="Étape '+(i+1)+'">★</span>').join("");
+}
+function setHead(){
+  let k=ans[cur]!==null?cur:cur-1;const ko=k>=0&&ans[k]!==null&&ans[k]!==Q[k].bonne;
+  const box=$("#head .photo"),want=PHOTOS[ko?"teteKo":"tete"].src;
+  if(box.dataset.cur===want)return;box.dataset.cur=want;
+  box.innerHTML='<img alt="Sacha" src="'+want+'">';
+  const h=$("#head");h.classList.remove("hop");void h.offsetWidth;h.classList.add("hop");
+}
+function moveHead(){
+  const pct=cur/(N-1)*100;
+  $("#head").style.left=pct+"%";$("#fill").style.width=pct+"%";
+  const h=$("#head");h.classList.remove("hop");void h.offsetWidth;h.classList.add("hop");
+  $("#qcount").textContent="Question "+(cur+1)+" / "+N;setHead();
+  const done=ans.filter(a=>a!==null).length;
+  document.querySelectorAll(".badge").forEach((b,i)=>b.classList.toggle("got",done>=MILESTONES[i]));
+}
+
+const OKS=["Bien joué, dresseur !","Dans le mille !","Tu connais ton Sacha !","Bravo, badge mérité !","Exact ! Sacha valide.","Chapeau, dresseur !"];
+const KOS=["Raté !","Oups, pas tout à fait…","Eh non !","Perdu, dresseur !","Presque… ou pas !","Aïe !"];
+function renderQ(dir,fresh){
+  const q=Q[cur],a=ans[cur],done=a!==null,ok=done&&a===q.bonne;
+  const opts=q.o.map((o,i)=>{let c="opt";if(done){if(i===q.bonne)c+=" good";else if(i===a)c+=" bad";else c+=" dim";if(fresh&&(i===a))c+=" now"}return '<button class="'+c+'" data-i="'+i+'"'+(done?" disabled":"")+'><b>'+L[i]+'</b><span>'+esc(o)+'</span></button>'}).join("");
+  const fb=done?'<div class="fb '+(ok?"ok":"ko")+'">'+(ok?"✅ "+OKS[cur%OKS.length]:"❌ "+KOS[cur%KOS.length]+"<small>La bonne réponse : "+L[q.bonne]+". "+esc(q.o[q.bonne])+"</small>")+'</div>':"";
+  if(fresh){$(".opts").innerHTML=opts;$(".qcard").insertAdjacentHTML("beforeend",fb)}
+  else{$("#qbox").innerHTML='<div class="qcard qanim'+(dir<0?" back":"")+'"><span class="qnum">Question '+(cur+1)+'</span><h2 class="qtext">'+esc(q.t)+'</h2>'+(q.photo?'<div class="photo" data-photo="'+q.photo+'"></div>':'')+'<div class="opts">'+opts+'</div>'+fb+'</div>';if(q.photo)paintPhotos();moveHead()}
+  $("#prev").disabled=cur===0;
+  $("#next").textContent=cur===N-1?"Voir mon résultat":"Question suivante";
+  $("#next").disabled=!done;
+  $("#live").textContent="★ "+score()+" pt"+(score()>1?"s":"");
+}
+$("#qbox").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b||ans[cur]!==null)return;ans[cur]=+b.dataset.i;renderQ(0,true);setHead();
+  const n=ans.filter(x=>x!==null).length;document.querySelectorAll(".badge").forEach((g,i)=>g.classList.toggle("got",n>=MILESTONES[i]));
+  if(MILESTONES.includes(n))setTimeout(()=>toast("Nouvelle étape débloquée !"),700);
+  setTimeout(()=>{const f=$(".fb");if(f&&f.getBoundingClientRect().bottom>innerHeight)f.scrollIntoView({behavior:"smooth",block:"center"})},100)});
+
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),1300)}
+$("#next").addEventListener("click",()=>{
+  if(ans[cur]===null)return;
+  if(cur===N-1){finish();return}
+  cur++;
+  if(cur===PAUSE_AFTER&&!memoSeen){memoSeen=true;moveHead();show("memo");return}
+  scrollTo(0,0);renderQ(1);
+});
+$("#prev").addEventListener("click",()=>{if(cur>0){cur--;scrollTo(0,0);renderQ(-1)}});
+$("#memo-go").addEventListener("click",()=>{show("quiz");renderQ(1)});
+
+/* Score */
+function score(){return Q.reduce((s,q,i)=>s+(q.bonne!==null&&ans[i]===q.bonne?1:0),0)}
+function message(s){return MSG.find(m=>s<=m[0])[1]}
+async function finish(){
+  const s=score();
+  $("#r-photo").dataset.photo=s<=7?"res1":s<=14?"res2":"res3";paintPhotos();
+  $("#r-name").textContent=(s>=15?"Bravo ":s>=8?"Pas mal, ":"Courage, ")+name+" !";
+  $("#r-score").innerHTML=s+"<small> / "+N+"</small>";
+  $("#r-msg").textContent=message(s);
+  $("#r-sub").textContent=s+" bonne"+(s>1?"s":"")+" réponse"+(s>1?"s":"")+" sur "+N;
+  $("#ansrows").innerHTML=Q.map((q,i)=>{const ok=ans[i]===q.bonne;return '<div class="row '+(ok?"good":"miss")+'"><span class="n">'+(i+1)+'</span><span class="a"><span class="q">'+esc(q.t)+'</span>Ta réponse : '+L[ans[i]]+". "+esc(q.o[ans[i]])+(ok?"":'<span class="right">Bonne réponse : '+L[q.bonne]+". "+esc(q.o[q.bonne])+'</span>')+'</span><span class="mark">'+(ok?"✅":"❌")+'</span></div>'}).join("");
+  show("result");confetti(s);
+  try{await saveScore({prenom:name,score:s})}catch(e){}
+}
+$("#share").addEventListener("click",async()=>{
+  const t="J'ai fait "+score()+"/18 au quiz « Qui connaît vraiment Sacha ? » ! Qui fait mieux ? "+location.href.split("#")[0];
+  try{await navigator.clipboard.writeText(t);toast("Copié ! Colle-le dans le groupe famille")}catch(e){toast("Copie impossible ici")}
+});
+
+/* Confettis */
+function confetti(s){
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const c=$("#confetti"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+  const cols=["#C98568","#8E9B7F","#F5E4DA","#C4A15A","#E6EBDF"],n=s>=15?180:110;
+  const P=Array.from({length:n},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.6,r:4+Math.random()*6,c:cols[Math.floor(Math.random()*5)],vy:2+Math.random()*3,vx:-1.5+Math.random()*3,a:Math.random()*6,star:Math.random()<.3}));
+  let f=0;(function tick(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.a+=.1;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;if(p.star){x.font=p.r*3+"px sans-serif";x.fillText("★",0,0)}else x.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6);x.restore()});if(++f<240)requestAnimationFrame(tick);else x.clearRect(0,0,c.width,c.height)})();
+}
+
+/* Stockage des scores */
+const LS="quiz-sacha-scores";
+function sbHeaders(){const h={apikey:SUPABASE_KEY};if(SUPABASE_KEY.startsWith("eyJ"))h.Authorization="Bearer "+SUPABASE_KEY;return h}
+function localGet(){try{return JSON.parse(localStorage.getItem(LS))||[]}catch(e){return[]}}
+async function saveScore(r){
+  if(SUPABASE_URL){const r2=await fetch(SUPABASE_URL.replace(/\/+$/,"")+"/rest/v1/scores",{method:"POST",headers:{...sbHeaders(),"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(r)});return}
+  try{const a=localGet();a.push({...r,created_at:new Date().toISOString()});localStorage.setItem(LS,JSON.stringify(a))}catch(e){}
+}
+async function fetchScores(){
+  if(SUPABASE_URL){const base=SUPABASE_URL.replace(/\/+$/,"");const res=await fetch(base+"/rest/v1/scores?select=prenom,score,created_at&order=score.desc,created_at.asc",{headers:sbHeaders()});if(!res.ok)throw new Error(res.status);return res.json()}
+  return localGet().sort((a,b)=>b.score-a.score||a.created_at.localeCompare(b.created_at));
+}
+async function loadBoard(){
+  $("#b-note").textContent=SUPABASE_URL?"":"Mode démo : le classement n'est gardé que sur cet appareil. Il sera partagé avec toute la famille une fois en ligne.";
+  $("#podium").innerHTML="";$("#list").innerHTML='<p class="empty">Chargement du classement…</p>';
+  let rows=[];try{rows=await fetchScores()}catch(e){$("#list").innerHTML='<p class="empty">Classement indisponible pour le moment.</p>';return}
+  if(!rows.length){$("#list").innerHTML='<p class="empty">Aucun dresseur pour l\'instant. Sois le premier !</p>';return}
+  rows.forEach(r=>r.rank=1+rows.filter(o=>o.score>r.score).length);
+  const med={1:"🥇",2:"🥈",3:"🥉"};
+  $("#podium").innerHTML=rows.slice(0,3).map((r,i)=>'<div class="step p'+(i+1)+'"><span class="who">'+esc(r.prenom)+'</span><span class="pts">'+r.score+' / 18</span><div class="block">'+(med[r.rank]||r.rank)+'</div></div>').join("");
+  $("#list").innerHTML=rows.slice(3).map(r=>'<div class="row"><span class="n">'+r.rank+'<sup>e</sup></span><span class="a">'+esc(r.prenom)+'</span><span class="s">'+r.score+' / 18</span></div>').join("");
+}
+}
+</script>
+</body>
+</html>
